@@ -24,3 +24,11 @@ Explains how the backlog is created, refined, prioritized, and maintained.
 Describes the sprint rhythm, ceremonies, and review/retrospective practices used by the team.
 
 Each page should be read together, as they form a coherent and consistent working agreement for contributors.
+
+## Framework Components
+
+- [[Definition of Ready]]
+- [[Definition of Done]]
+- [[Backlog Management]]
+- [[Sprint Cadence]]
+
