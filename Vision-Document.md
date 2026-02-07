@@ -147,7 +147,7 @@ The following documents support and justify the strategic and business decisions
   Excel matrix detailing stakeholders, influence, interest, and engagement strategy.
 
   ⚠️ *Current working version available on QA branch (pre-production)*  
-https://github.com/Bond52/sawaka/blob/qa/docs/context-analysis/Stakeholder%20Matrix%20v1.0_Sawaka.xlsx
+🔗 [View Stakeholder Matrix (QA)](https://github.com/Bond52/sawaka/blob/qa/docs/context-analysis/Stakeholder%20Matrix%20v1.0_Sawaka.xlsx)
 
 
 
