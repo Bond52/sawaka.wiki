@@ -141,11 +141,14 @@ The following documents support and justify the strategic and business decisions
 - [[PESTLE-Analysis]]
 - [[Market-Analysis]]
 
-## 📎 Supporting Documents
+### 📎 Supporting Documents
 
 - **Stakeholder Matrix (v1.0)**  
-  Excel matrix detailing stakeholders, influence, interest, and engagement strategy.  
-  👉 [Download Stakeholder Matrix](https://github.com/Bond52/sawaka/blob/main/docs/Stakeholder%20Matrix%20v1.0_Sawaka.xlsx)
+  Excel matrix detailing stakeholders, influence, interest, and engagement strategy.
+
+  ⚠️ *Current working version available on QA branch (pre-production)*  
+  https://github.com/Bond52/sawaka/blob/qa/docs/Stakeholder%20Matrix%20v1.0_Sawaka.xlsx
+
 
 
 
