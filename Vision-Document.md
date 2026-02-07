@@ -133,3 +133,11 @@ Version 1 focuses on core project generation, marketplace, and directories.
 Version 2 introduces business intelligence tools for performance and opportunity analysis.
 
 Version 3 enables phone and SMS interaction for contextual assistance.
+
+## Supporting Strategic Analyses
+
+The following documents support and justify the strategic and business decisions described in this Vision Document:
+
+- [[Market-Analysis]]
+- [[PESTLE-Analysis]]
+
