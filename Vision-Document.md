@@ -138,6 +138,7 @@ Version 3 enables phone and SMS interaction for contextual assistance.
 
 The following documents support and justify the strategic and business decisions described in this Vision Document:
 
-- [[Market-Analysis]]
 - [[PESTLE-Analysis]]
+- [[Market-Analysis]]
+
 
