@@ -140,6 +140,7 @@ The following documents support and justify the strategic and business decisions
 
 - [[PESTLE-Analysis]]
 - [[Market-Analysis]]
+- **Interactive Strategic Dashboard (Live)** – [[Strategic-Dashboard]]
 
 ### 📎 Supporting Documents
 
